@@ -1,0 +1,397 @@
+timestamp_utc,vantage,domain,ip,asn,asn_org,probe,success,tls_version,negotiated_group,pq_negotiated,clienthello_bytes,tcp_connect_ms,handshake_ms,error
+2026-12-21T06:08:35+00:00,hotspot,google.com,142.250.187.46,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,49.5,325.2,
+2026-12-21T06:08:38+00:00,hotspot,google.com,142.250.187.46,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,243,49.5,295.6,
+2026-12-21T06:08:41+00:00,hotspot,cloudflare.com,104.16.133.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,30.6,146.7,
+2026-12-21T06:08:43+00:00,hotspot,cloudflare.com,104.16.133.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,247,30.6,134.9,
+2026-12-21T06:09:01+00:00,hotspot,ezviz7.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:09:03+00:00,hotspot,ezviz7.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:09:06+00:00,hotspot,amazonaws.com,166.117.149.112,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,50.1,553.8,
+2026-12-21T06:09:09+00:00,hotspot,amazonaws.com,166.117.149.112,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,246,50.1,532.1,
+2026-12-21T06:09:12+00:00,hotspot,facebook.com,57.144.148.1,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,49.5,215.9,
+2026-12-21T06:09:14+00:00,hotspot,facebook.com,57.144.148.1,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,245,49.5,188.1,
+2026-12-21T06:09:17+00:00,hotspot,fbcdn.net,157.240.227.35,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,49.8,203.4,
+2026-12-21T06:09:19+00:00,hotspot,fbcdn.net,157.240.227.35,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,242,49.8,199.6,
+2026-12-21T06:09:22+00:00,hotspot,googleapis.com,142.250.187.68,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,47.1,313.1,
+2026-12-21T06:09:24+00:00,hotspot,googleapis.com,142.250.187.68,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,247,47.1,289.8,
+2026-12-21T06:09:27+00:00,hotspot,youtube.com,142.251.150.4,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,54.6,297.7,
+2026-12-21T06:09:29+00:00,hotspot,youtube.com,142.251.150.4,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,244,54.6,333.8,
+2026-12-21T06:09:32+00:00,hotspot,apple.com,17.253.144.10,714,"APPLE-ENGINEERING - Apple Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,122.4,407.3,
+2026-12-21T06:09:35+00:00,hotspot,apple.com,17.253.144.10,714,"APPLE-ENGINEERING - Apple Inc., US",classical,True,TLSv1.3,X25519,False,242,122.4,399.8,
+2026-12-21T06:09:53+00:00,hotspot,hicloudcam.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:09:55+00:00,hotspot,hicloudcam.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:09:58+00:00,hotspot,microsoft.com,150.171.109.163,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,46.9,188.7,
+2026-12-21T06:10:00+00:00,hotspot,microsoft.com,150.171.109.163,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,246,46.9,134.5,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:10:03+00:00,hotspot,gstatic.com,142.250.203.163,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,48.6,318.3,
+2026-12-21T06:10:06+00:00,hotspot,gstatic.com,142.250.203.163,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,244,48.6,307.7,
+2026-12-21T06:10:24+00:00,hotspot,akamai.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:10:26+00:00,hotspot,akamai.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:10:29+00:00,hotspot,instagram.com,57.144.148.34,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,49.5,195.7,
+2026-12-21T06:10:31+00:00,hotspot,instagram.com,57.144.148.34,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,246,49.5,307.1,
+2026-12-21T06:10:49+00:00,hotspot,akamaiedge.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:10:51+00:00,hotspot,akamaiedge.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:10:55+00:00,hotspot,linkedin.com,130.211.32.14,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,140.8,543.6,
+2026-12-21T06:10:57+00:00,hotspot,linkedin.com,130.211.32.14,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,245,140.8,479.9,
+2026-12-21T06:11:02+00:00,hotspot,azure.com,20.76.201.171,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1428,148.2,1612.1,
+2026-12-21T06:11:04+00:00,hotspot,azure.com,20.76.201.171,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,242,148.2,512.5,
+2026-12-21T06:11:23+00:00,hotspot,gwfb.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:11:25+00:00,hotspot,gwfb.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:11:28+00:00,hotspot,twitter.com,162.159.140.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,30.0,125.8,
+2026-12-21T06:11:30+00:00,hotspot,twitter.com,162.159.140.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,30.0,138.8,
+2026-12-21T06:11:34+00:00,hotspot,triplinkintl.com,43.107.189.231,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",hybrid,False,TLSv1.3,<NULL>,False,1435,111.3,670.3,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:11:36+00:00,hotspot,triplinkintl.com,43.107.189.231,45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd., CN",classical,False,TLSv1.3,<NULL>,False,249,111.3,262.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:11:54+00:00,hotspot,akadns.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:11:56+00:00,hotspot,akadns.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:11:59+00:00,hotspot,googletagmanager.com,142.251.37.72,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1439,58.7,341.5,
+2026-12-21T06:12:02+00:00,hotspot,googletagmanager.com,142.251.37.72,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,253,58.7,340.4,
+2026-12-21T06:12:05+00:00,hotspot,googlevideo.com,142.251.37.132,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,61.3,548.1,
+2026-12-21T06:12:07+00:00,hotspot,googlevideo.com,142.251.37.132,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,248,61.3,317.3,
+2026-12-21T06:12:25+00:00,hotspot,cloudfront.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:12:27+00:00,hotspot,cloudfront.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:12:31+00:00,hotspot,mail.ru,185.180.201.1,47764,"VK-AS - LLC VK, RU",hybrid,False,TLSv1.3,<NULL>,False,1426,266.5,436.7,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:12:33+00:00,hotspot,mail.ru,185.180.201.1,47764,"VK-AS - LLC VK, RU",classical,False,TLSv1.3,<NULL>,False,240,266.5,477.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:12:37+00:00,hotspot,amazon.com,98.87.170.71,14618,"AMAZON-AES - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519,False,1429,246.1,963.4,
+2026-12-21T06:12:40+00:00,hotspot,amazon.com,98.87.170.71,14618,"AMAZON-AES - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,243,246.1,853.8,
+2026-12-21T06:12:43+00:00,hotspot,domaincontrol.com,127.0.0.1,NA,NA,hybrid,False,,,False,,,252.4,4087CD72E07F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+2026-12-21T06:12:45+00:00,hotspot,domaincontrol.com,127.0.0.1,NA,NA,classical,False,,,False,,,25.9,40E70FBF7C7F0000:error:8000006F:system library:BIO_connect:Connection refused:../crypto/bio/bio_sock2.c:183:calling connect()
+2026-12-21T06:12:48+00:00,hotspot,github.com,20.207.73.82,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1429,83.1,362.9,
+2026-12-21T06:12:50+00:00,hotspot,github.com,20.207.73.82,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,243,83.1,286.7,
+2026-12-21T06:13:08+00:00,hotspot,aaplimg.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:13:10+00:00,hotspot,aaplimg.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:13:13+00:00,hotspot,sharepoint.com,13.107.136.10,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1433,53.3,196.7,write:errno=104
+2026-12-21T06:13:15+00:00,hotspot,sharepoint.com,13.107.136.10,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,247,53.3,145.1,write:errno=104
+2026-12-21T06:13:34+00:00,hotspot,trafficmanager.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:13:36+00:00,hotspot,trafficmanager.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:13:39+00:00,hotspot,wikipedia.org,103.102.166.224,14907,"WIKIMEDIA - Wikimedia Foundation Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,117.0,394.7,
+2026-12-21T06:13:42+00:00,hotspot,wikipedia.org,103.102.166.224,14907,"WIKIMEDIA - Wikimedia Foundation Inc., US",classical,True,TLSv1.3,X25519,False,246,117.0,451.7,
+2026-12-21T06:14:00+00:00,hotspot,h264.io,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:14:02+00:00,hotspot,h264.io,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:14:05+00:00,hotspot,dzen.ru,95.163.218.220,47764,"VK-AS - LLC VK, RU",hybrid,True,TLSv1.3,X25519MLKEM768,True,1426,220.8,627.2,
+2026-12-21T06:14:22+00:00,hotspot,dzen.ru,95.163.218.220,47764,"VK-AS - LLC VK, RU",classical,False,,,False,,220.8,,timeout
+2026-12-21T06:14:25+00:00,hotspot,office.com,13.107.6.156,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1429,54.7,247.0,write:errno=104
+2026-12-21T06:14:27+00:00,hotspot,office.com,13.107.6.156,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,243,54.7,134.7,write:errno=104
+2026-12-21T06:14:31+00:00,hotspot,netflix.com,207.45.73.1,40027,"NETFLIX-ASN - Netflix Streaming Services Inc., US",hybrid,True,TLSv1.3,X25519,False,1430,131.7,1302.3,
+2026-12-21T06:14:34+00:00,hotspot,netflix.com,207.45.73.1,40027,"NETFLIX-ASN - Netflix Streaming Services Inc., US",classical,True,TLSv1.3,X25519,False,244,131.7,913.2,
+2026-12-21T06:14:38+00:00,hotspot,cloud.microsoft,20.76.201.171,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1434,150.7,1003.1,
+2026-12-21T06:14:40+00:00,hotspot,cloud.microsoft,20.76.201.171,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,248,150.7,642.4,
+2026-12-21T06:14:59+00:00,hotspot,gtld-servers.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:15:01+00:00,hotspot,gtld-servers.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:15:04+00:00,hotspot,fastly.net,151.101.129.6,54113,"FASTLY - Fastly, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1429,53.9,208.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:15:06+00:00,hotspot,fastly.net,151.101.129.6,54113,"FASTLY - Fastly, Inc., US",classical,False,TLSv1.3,<NULL>,False,243,53.9,121.4,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:15:09+00:00,hotspot,live.com,204.79.197.212,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1427,54.5,200.9,write:errno=104
+2026-12-21T06:15:11+00:00,hotspot,live.com,204.79.197.212,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,241,54.5,136.6,write:errno=104
+2026-12-21T06:15:29+00:00,hotspot,apple-dns.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:15:31+00:00,hotspot,apple-dns.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:15:34+00:00,hotspot,whatsapp.net,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,52.8,278.3,
+2026-12-21T06:15:36+00:00,hotspot,whatsapp.net,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,245,52.8,201.8,
+2026-12-21T06:15:55+00:00,hotspot,office.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:15:57+00:00,hotspot,office.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:15:59+00:00,hotspot,x.com,162.159.140.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1424,31.3,133.6,
+2026-12-21T06:16:01+00:00,hotspot,x.com,162.159.140.229,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,238,31.3,151.6,
+2026-12-21T06:16:19+00:00,hotspot,pv-cdn.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:16:21+00:00,hotspot,pv-cdn.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:16:24+00:00,hotspot,bing.com,150.171.28.10,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1427,56.0,147.1,write:errno=104
+2026-12-21T06:16:26+00:00,hotspot,bing.com,150.171.28.10,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,241,56.0,135.9,write:errno=104
+2026-12-21T06:16:29+00:00,hotspot,youtu.be,142.251.37.78,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1427,71.3,345.9,
+2026-12-21T06:16:32+00:00,hotspot,youtu.be,142.251.37.78,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,241,71.3,330.8,
+2026-12-21T06:16:35+00:00,hotspot,windows.net,20.70.246.20,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1430,284.1,1067.0,
+2026-12-21T06:16:38+00:00,hotspot,windows.net,20.70.246.20,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,244,284.1,723.5,
+2026-12-21T06:16:41+00:00,hotspot,doubleclick.net,142.250.202.142,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,52.9,304.8,
+2026-12-21T06:16:43+00:00,hotspot,doubleclick.net,142.250.202.142,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,248,52.9,297.8,
+2026-12-21T06:16:46+00:00,hotspot,googlesyndication.com,142.251.37.68,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1440,56.6,334.1,
+2026-12-21T06:16:49+00:00,hotspot,googlesyndication.com,142.251.37.68,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,254,56.6,321.8,
+2026-12-21T06:16:52+00:00,hotspot,googleusercontent.com,142.251.37.129,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1440,56.5,349.8,
+2026-12-21T06:16:54+00:00,hotspot,googleusercontent.com,142.251.37.129,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,254,56.5,317.7,
+2026-12-21T06:16:57+00:00,hotspot,pinterest.com,151.101.64.84,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,53.4,192.3,
+2026-12-21T06:16:59+00:00,hotspot,pinterest.com,151.101.64.84,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,246,53.4,186.9,
+2026-12-21T06:17:02+00:00,hotspot,cloudflare.net,104.17.156.85,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1433,121.6,414.7,
+2026-12-21T06:17:05+00:00,hotspot,cloudflare.net,104.17.156.85,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,247,121.6,410.0,
+2026-12-21T06:17:07+00:00,hotspot,wa.me,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1424,52.4,210.9,
+2026-12-21T06:17:09+00:00,hotspot,wa.me,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,238,52.4,186.0,
+2026-12-21T06:17:12+00:00,hotspot,goo.gl,142.250.200.174,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1425,50.5,318.5,
+2026-12-21T06:17:14+00:00,hotspot,goo.gl,142.250.200.174,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,239,50.5,302.4,
+2026-12-21T06:17:17+00:00,hotspot,zoom.us,170.114.52.2,209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1426,34.3,159.3,
+2026-12-21T06:17:19+00:00,hotspot,zoom.us,170.114.52.2,209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",classical,True,TLSv1.3,X25519,False,240,34.3,141.0,
+2026-12-21T06:17:23+00:00,hotspot,myfritz.net,212.42.244.100,44716,"DHOSTING-NET - D-hosting die Rackspace & Connectivity GmbH, DE",hybrid,True,TLSv1.3,X25519,False,1430,156.4,932.3,
+2026-12-21T06:17:26+00:00,hotspot,myfritz.net,212.42.244.100,44716,"DHOSTING-NET - D-hosting die Rackspace & Connectivity GmbH, DE",classical,True,TLSv1.3,X25519,False,244,156.4,539.4,
+2026-12-21T06:17:44+00:00,hotspot,dotaplabs.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:17:46+00:00,hotspot,dotaplabs.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:17:49+00:00,hotspot,whatsapp.com,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,50.7,200.9,
+2026-12-21T06:17:51+00:00,hotspot,whatsapp.com,57.144.149.32,32934,"FACEBOOK - Meta Platforms, Inc., US",classical,True,TLSv1.3,X25519,False,245,50.7,195.3,
+2026-12-21T06:18:10+00:00,hotspot,tiktok.com,23.215.7.23,,,hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,116.5,435.0,
+2026-12-21T06:18:12+00:00,hotspot,tiktok.com,23.215.7.23,,,classical,True,TLSv1.3,X25519,False,243,116.5,463.8,
+2026-12-21T06:18:15+00:00,hotspot,icloud.com,17.253.144.10,714,"APPLE-ENGINEERING - Apple Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,123.0,427.7,
+2026-12-21T06:18:17+00:00,hotspot,icloud.com,17.253.144.10,714,"APPLE-ENGINEERING - Apple Inc., US",classical,True,TLSv1.3,X25519,False,243,123.0,364.8,
+2026-12-21T06:18:22+00:00,hotspot,wordpress.org,66.6.42.252,2635,"AUTOMATTIC - Automattic, Inc, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,231.2,725.1,
+2026-12-21T06:18:24+00:00,hotspot,wordpress.org,66.6.42.252,2635,"AUTOMATTIC - Automattic, Inc, US",classical,True,TLSv1.3,X25519,False,246,231.2,798.5,
+2026-12-21T06:18:27+00:00,hotspot,adobe.com,119.152.194.168,17557,"PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,10.5,286.7,
+2026-12-21T06:18:29+00:00,hotspot,adobe.com,119.152.194.168,17557,"PKTELECOM-AS-PK - Pakistan Telecommunication Company Limited, PK",classical,True,TLSv1.3,X25519,False,242,10.5,168.6,
+2026-12-21T06:18:48+00:00,hotspot,gvt1.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:18:50+00:00,hotspot,gvt1.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:19:23+00:00,hotspot,lsrelayaccess.com,52.92.251.155,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,False,,,False,,,,timeout
+2026-12-21T06:19:40+00:00,hotspot,lsrelayaccess.com,52.92.251.155,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,False,,,False,,,,timeout
+2026-12-21T06:19:44+00:00,hotspot,yahoo.com,74.6.231.21,36646,"YAHOO-NE1 - Yahoo Holdings Inc., US",hybrid,True,TLSv1.3,X25519,False,1428,266.1,997.1,
+2026-12-21T06:19:47+00:00,hotspot,yahoo.com,74.6.231.21,36646,"YAHOO-NE1 - Yahoo Holdings Inc., US",classical,True,TLSv1.3,X25519,False,242,266.1,972.9,
+2026-12-21T06:19:50+00:00,hotspot,googledomains.com,216.239.32.29,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1436,101.7,491.5,
+2026-12-21T06:19:53+00:00,hotspot,googledomains.com,216.239.32.29,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,250,101.7,355.0,
+2026-12-21T06:20:16+00:00,hotspot,gandi.net,217.70.185.65,29169,"GANDI-AS - GANDI SAS, FR",hybrid,True,TLSv1.3,X25519,False,1428,,5257.8,
+2026-12-21T06:20:19+00:00,hotspot,gandi.net,217.70.185.65,29169,"GANDI-AS - GANDI SAS, FR",classical,True,TLSv1.3,X25519,False,242,,1312.1,
+2026-12-21T06:20:24+00:00,hotspot,astrumu.io,103.224.182.212,133618,"TRELLIAN-AS-AP - Trellian Pty. Limited, AU",hybrid,True,TLSv1.3,X25519,False,1429,273.3,1546.6,
+2026-12-21T06:20:28+00:00,hotspot,astrumu.io,103.224.182.212,133618,"TRELLIAN-AS-AP - Trellian Pty. Limited, AU",classical,True,TLSv1.3,X25519,False,243,273.3,1487.6,
+2026-12-21T06:20:47+00:00,hotspot,supertms.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:20:49+00:00,hotspot,supertms.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:21:07+00:00,hotspot,a2z.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:21:09+00:00,hotspot,a2z.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:21:27+00:00,hotspot,tiktokcdn.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:21:29+00:00,hotspot,tiktokcdn.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:21:47+00:00,hotspot,windowsupdate.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:21:49+00:00,hotspot,windowsupdate.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:22:08+00:00,hotspot,edgekey.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:22:10+00:00,hotspot,edgekey.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:22:28+00:00,hotspot,virginm.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:22:30+00:00,hotspot,virginm.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:22:34+00:00,hotspot,opera.com,185.26.182.104,39832,"NO-OPERA - Opera Norway AS, NO",hybrid,True,TLSv1.3,X25519,False,1428,170.7,862.3,
+2026-12-21T06:22:37+00:00,hotspot,opera.com,185.26.182.104,39832,"NO-OPERA - Opera Norway AS, NO",classical,True,TLSv1.3,X25519,False,242,170.7,659.9,
+2026-12-21T06:22:40+00:00,hotspot,spotify.com,35.186.224.24,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,151.0,584.6,
+2026-12-21T06:22:42+00:00,hotspot,spotify.com,35.186.224.24,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,244,151.0,432.2,
+2026-12-21T06:22:46+00:00,hotspot,amazonvideo.com,13.224.236.34,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,51.6,338.6,
+2026-12-21T06:22:48+00:00,hotspot,amazonvideo.com,13.224.236.34,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,248,51.6,186.2,
+2026-12-21T06:22:51+00:00,hotspot,b-cdn.net,79.127.213.216,60068,"CDN77 - Datacamp Limited, GB",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,130.2,392.0,
+2026-12-21T06:22:53+00:00,hotspot,b-cdn.net,79.127.213.216,60068,"CDN77 - Datacamp Limited, GB",classical,True,TLSv1.3,X25519,False,242,130.2,440.9,
+2026-12-21T06:23:11+00:00,hotspot,microsoftonline.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:23:13+00:00,hotspot,microsoftonline.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:23:19+00:00,hotspot,skype.com,20.236.44.162,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1428,273.6,1037.5,
+2026-12-21T06:23:22+00:00,hotspot,skype.com,20.236.44.162,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,242,273.6,922.2,
+2026-12-21T06:23:40+00:00,hotspot,aws.dev,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:23:42+00:00,hotspot,aws.dev,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:23:45+00:00,hotspot,vimeo.com,162.159.138.60,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,31.2,140.3,
+2026-12-21T06:23:47+00:00,hotspot,vimeo.com,162.159.138.60,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,242,31.2,256.7,
+2026-12-21T06:23:50+00:00,hotspot,roblox.com,128.116.97.3,22697,"ROBLOX-PRODUCTION - Roblox, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,111.7,433.5,
+2026-12-21T06:23:53+00:00,hotspot,roblox.com,128.116.97.3,22697,"ROBLOX-PRODUCTION - Roblox, US",classical,True,TLSv1.3,X25519,False,243,111.7,468.0,
+2026-12-21T06:23:57+00:00,hotspot,baidu.com,110.242.74.102,4837,"CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN",hybrid,False,TLSv1.3,<NULL>,False,1428,324.8,1703.2,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:24:00+00:00,hotspot,baidu.com,110.242.74.102,4837,"CHINA169-Backbone - CHINA UNICOM China169 Backbone, CN",classical,False,TLSv1.3,<NULL>,False,242,324.8,694.3,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:24:18+00:00,hotspot,cdninstagram.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:24:20+00:00,hotspot,cdninstagram.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:24:25+00:00,hotspot,digicert.com,45.60.131.229,19551,"INCAPSULA - Incapsula Inc, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,243.0,1123.3,
+2026-12-21T06:24:28+00:00,hotspot,digicert.com,45.60.131.229,19551,"INCAPSULA - Incapsula Inc, US",classical,True,TLSv1.3,X25519,False,245,243.0,948.0,
+2026-12-21T06:24:46+00:00,hotspot,cdn77.org,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:24:48+00:00,hotspot,cdn77.org,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:24:52+00:00,hotspot,qq.com,203.205.254.157,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",hybrid,False,TLSv1.3,<NULL>,False,1425,173.3,594.2,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:24:54+00:00,hotspot,qq.com,203.205.254.157,132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue, CN",classical,False,TLSv1.3,<NULL>,False,239,173.3,412.6,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:24:58+00:00,hotspot,tiktokv.com,23.209.46.162,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,227.3,447.8,
+2026-12-21T06:25:00+00:00,hotspot,tiktokv.com,23.209.46.162,20940,"AKAMAI-ASN1 - Akamai International B.V., NL",classical,True,TLSv1.3,X25519,False,244,227.3,621.2,
+2026-12-21T06:25:08+00:00,hotspot,ntp.org,204.93.207.22,23352,"SERVERCENTRAL - DEFT.COM, US",hybrid,False,TLSv1.3,<NULL>,False,1426,,927.5,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:25:18+00:00,hotspot,ntp.org,204.93.207.22,23352,"SERVERCENTRAL - DEFT.COM, US",classical,False,TLSv1.3,<NULL>,False,240,,7752.3,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:25:37+00:00,hotspot,3gppnetwork.org,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:25:39+00:00,hotspot,3gppnetwork.org,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:25:42+00:00,hotspot,nginx.org,3.125.197.172,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1428,244.7,723.3,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:25:45+00:00,hotspot,nginx.org,3.125.197.172,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,False,TLSv1.3,<NULL>,False,242,244.7,571.0,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:25:48+00:00,hotspot,mozilla.org,35.190.14.201,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,183.4,620.0,
+2026-12-21T06:25:51+00:00,hotspot,mozilla.org,35.190.14.201,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,244,183.4,703.0,
+2026-12-21T06:25:56+00:00,hotspot,epicgames.com,54.82.231.103,14618,"AMAZON-AES - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519,False,1432,304.4,1422.3,
+2026-12-21T06:25:59+00:00,hotspot,epicgames.com,54.82.231.103,14618,"AMAZON-AES - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,246,304.4,950.3,
+2026-12-21T06:26:03+00:00,hotspot,f5.com,159.60.134.0,35280,"F5 - F5 Networks SARL, FR",hybrid,True,TLSv1.3,X25519MLKEM768,True,1425,207.3,1128.6,
+2026-12-21T06:26:06+00:00,hotspot,f5.com,159.60.134.0,35280,"F5 - F5 Networks SARL, FR",classical,True,TLSv1.3,X25519,False,239,207.3,966.8,
+2026-12-21T06:26:09+00:00,hotspot,blogspot.com,142.250.200.169,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,47.5,538.1,
+2026-12-21T06:26:12+00:00,hotspot,blogspot.com,142.250.200.169,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,245,47.5,488.3,
+2026-12-21T06:26:45+00:00,hotspot,t.me,149.154.167.99,62041,"Telegram - Telegram Messenger Inc, VG",hybrid,False,,,False,,,,timeout
+2026-12-21T06:27:02+00:00,hotspot,t.me,149.154.167.99,62041,"Telegram - Telegram Messenger Inc, VG",classical,False,,,False,,,,timeout
+2026-12-21T06:27:06+00:00,hotspot,intuit.com,23.41.36.208,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,203.0,700.3,
+2026-12-21T06:27:08+00:00,hotspot,intuit.com,23.41.36.208,16625,"AKAMAI-AS - Akamai Technologies, Inc., US",classical,True,TLSv1.3,X25519,False,243,203.0,694.9,
+2026-12-21T06:27:27+00:00,hotspot,edgesuite.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:27:29+00:00,hotspot,edgesuite.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:27:33+00:00,hotspot,nginx.com,159.60.134.0,35280,"F5 - F5 Networks SARL, FR",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,295.3,1214.8,
+2026-12-21T06:27:36+00:00,hotspot,nginx.com,159.60.134.0,35280,"F5 - F5 Networks SARL, FR",classical,True,TLSv1.3,X25519,False,242,295.3,817.2,
+2026-12-21T06:27:39+00:00,hotspot,wordpress.com,192.0.78.9,2635,"AUTOMATTIC - Automattic, Inc, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,122.2,434.8,
+2026-12-21T06:27:42+00:00,hotspot,wordpress.com,192.0.78.9,2635,"AUTOMATTIC - Automattic, Inc, US",classical,True,TLSv1.3,X25519,False,246,122.2,638.9,
+2026-12-21T06:27:46+00:00,hotspot,yandex.ru,5.255.255.77,13238,"YANDEX - YANDEX LLC, RU",hybrid,True,TLSv1.3,X25519,False,1428,209.7,1029.4,
+2026-12-21T06:27:49+00:00,hotspot,yandex.ru,5.255.255.77,13238,"YANDEX - YANDEX LLC, RU",classical,True,TLSv1.3,X25519,False,242,209.7,975.6,
+2026-12-21T06:27:52+00:00,hotspot,chatgpt.com,104.18.32.47,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,31.6,136.7,
+2026-12-21T06:27:54+00:00,hotspot,chatgpt.com,104.18.32.47,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,31.6,279.1,
+2026-12-21T06:27:58+00:00,hotspot,europa.eu,147.67.34.45,42848,"EC-AS - European Commission, LU",hybrid,True,TLSv1.3,X25519,False,1428,148.0,900.6,
+2026-12-21T06:28:01+00:00,hotspot,europa.eu,147.67.34.45,42848,"EC-AS - European Commission, LU",classical,True,TLSv1.3,X25519,False,242,148.0,801.0,
+2026-12-21T06:28:04+00:00,hotspot,sentry.io,34.111.148.117,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,218.0,611.4,
+2026-12-21T06:28:07+00:00,hotspot,sentry.io,34.111.148.117,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,242,218.0,778.7,
+2026-12-21T06:28:25+00:00,hotspot,2mdn.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:28:27+00:00,hotspot,2mdn.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:28:46+00:00,hotspot,azurefd.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:28:48+00:00,hotspot,azurefd.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:28:51+00:00,hotspot,msn.com,204.79.197.219,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1426,75.1,255.2,write:errno=104
+2026-12-21T06:28:53+00:00,hotspot,msn.com,204.79.197.219,8068,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,240,75.1,361.1,write:errno=104
+2026-12-21T06:28:56+00:00,hotspot,reddit.com,151.101.193.140,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,63.0,194.6,
+2026-12-21T06:28:58+00:00,hotspot,reddit.com,151.101.193.140,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,243,63.0,402.5,
+2026-12-21T06:29:02+00:00,hotspot,ui.com,108.139.86.102,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1425,102.6,219.0,
+2026-12-21T06:29:04+00:00,hotspot,ui.com,108.139.86.102,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,239,102.6,399.5,
+2026-12-21T06:29:07+00:00,hotspot,workers.dev,104.18.12.15,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,29.8,163.1,
+2026-12-21T06:29:09+00:00,hotspot,workers.dev,104.18.12.15,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,29.8,280.3,
+2026-12-21T06:29:28+00:00,hotspot,gvt2.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:29:30+00:00,hotspot,gvt2.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:29:48+00:00,hotspot,spo-msedge.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:29:50+00:00,hotspot,spo-msedge.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:29:54+00:00,hotspot,bit.ly,67.199.248.11,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1425,137.5,555.9,
+2026-12-21T06:29:57+00:00,hotspot,bit.ly,67.199.248.11,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,239,137.5,440.3,
+2026-12-21T06:30:15+00:00,hotspot,aliyuncs.com,106.15.148.44,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",hybrid,False,,,False,,424.9,,timeout
+2026-12-21T06:30:22+00:00,hotspot,aliyuncs.com,106.15.148.44,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",classical,True,TLSv1.3,X25519,False,245,424.9,4937.3,
+2026-12-21T06:30:25+00:00,hotspot,mybluehost.me,66.235.200.145,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1432,234.2,244.0,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:30:27+00:00,hotspot,mybluehost.me,66.235.200.145,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,False,TLSv1.3,<NULL>,False,246,234.2,96.5,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:30:45+00:00,hotspot,amazon.dev,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:30:47+00:00,hotspot,amazon.dev,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:30:51+00:00,hotspot,webex.com,144.196.130.69,13445,"WEBEX - Cisco Webex LLC, US",hybrid,False,TLSv1.3,<NULL>,False,1428,279.3,766.6,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:30:54+00:00,hotspot,webex.com,144.196.130.69,13445,"WEBEX - Cisco Webex LLC, US",classical,False,TLSv1.3,<NULL>,False,242,279.3,741.3,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:31:12+00:00,hotspot,root-servers.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:31:14+00:00,hotspot,root-servers.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:31:39+00:00,hotspot,archive.ph,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:31:41+00:00,hotspot,archive.ph,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:31:43+00:00,hotspot,openai.com,104.18.33.45,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,28.6,136.9,
+2026-12-21T06:31:46+00:00,hotspot,openai.com,104.18.33.45,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,243,28.6,138.7,
+2026-12-21T06:32:04+00:00,hotspot,fastly-edge.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:32:06+00:00,hotspot,fastly-edge.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:32:11+00:00,hotspot,samsung.com,211.45.27.231,6619,"SAMSUNGSDS-AS-KR-KR - SamsungSDS Inc., KR",hybrid,False,TLSv1.3,<NULL>,False,1430,362.9,1133.8,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:32:14+00:00,hotspot,samsung.com,211.45.27.231,6619,"SAMSUNGSDS-AS-KR-KR - SamsungSDS Inc., KR",classical,False,TLSv1.3,<NULL>,False,244,362.9,978.7,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:32:17+00:00,hotspot,github.io,185.199.109.153,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,115.1,253.2,
+2026-12-21T06:32:19+00:00,hotspot,github.io,185.199.109.153,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,242,115.1,406.0,
+2026-12-21T06:32:52+00:00,hotspot,tbcache.com,140.205.77.240,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",hybrid,False,,,False,,,,timeout
+2026-12-21T06:33:09+00:00,hotspot,tbcache.com,140.205.77.240,37963,"ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd., CN",classical,False,,,False,,,,timeout
+2026-12-21T06:33:13+00:00,hotspot,t-online.de,34.246.241.220,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,181.0,1029.4,
+2026-12-21T06:33:16+00:00,hotspot,t-online.de,34.246.241.220,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,244,181.0,876.5,
+2026-12-21T06:33:21+00:00,hotspot,yandex.net,213.180.204.242,13238,"YANDEX - YANDEX LLC, RU",hybrid,True,TLSv1.3,X25519,False,1429,308.8,1238.1,
+2026-12-21T06:33:24+00:00,hotspot,yandex.net,213.180.204.242,13238,"YANDEX - YANDEX LLC, RU",classical,True,TLSv1.3,X25519,False,243,308.8,1186.3,
+2026-12-21T06:33:29+00:00,hotspot,nih.gov,156.40.212.210,3527,"NIH-NET - National Institutes of Health, US",hybrid,False,TLSv1.3,<NULL>,False,1426,338.9,1583.7,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:33:31+00:00,hotspot,nih.gov,156.40.212.210,3527,"NIH-NET - National Institutes of Health, US",classical,False,TLSv1.3,<NULL>,False,240,338.9,851.4,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:33:35+00:00,hotspot,lencr.org,52.74.6.109,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,200.7,747.0,
+2026-12-21T06:33:38+00:00,hotspot,lencr.org,52.74.6.109,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,242,200.7,762.9,
+2026-12-21T06:33:57+00:00,hotspot,akam.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:33:59+00:00,hotspot,akam.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:34:23+00:00,hotspot,archive.is,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:34:25+00:00,hotspot,archive.is,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:34:28+00:00,hotspot,android.com,142.251.37.68,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,79.6,346.5,
+2026-12-21T06:34:31+00:00,hotspot,android.com,142.251.37.68,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,244,79.6,596.5,
+2026-12-21T06:34:36+00:00,hotspot,adobe.io,3.233.129.217,14618,"AMAZON-AES - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519,False,1427,1533.3,1331.0,
+2026-12-21T06:34:39+00:00,hotspot,adobe.io,3.233.129.217,14618,"AMAZON-AES - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,241,1533.3,927.1,
+2026-12-21T06:34:57+00:00,hotspot,nflxso.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:34:59+00:00,hotspot,nflxso.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:35:04+00:00,hotspot,dropbox.com,162.125.248.18,19679,"DROPBOX - Dropbox, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,305.7,669.2,
+2026-12-21T06:35:06+00:00,hotspot,dropbox.com,162.125.248.18,19679,"DROPBOX - Dropbox, Inc., US",classical,True,TLSv1.3,X25519,False,244,305.7,480.2,
+2026-12-21T06:35:10+00:00,hotspot,duckdns.org,15.157.202.164,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1430,306.7,922.6,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-21T06:35:13+00:00,hotspot,duckdns.org,15.157.202.164,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,False,TLSv1.3,<NULL>,False,244,306.7,864.5,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-21T06:35:17+00:00,hotspot,pushy.io,52.2.146.208,14618,"AMAZON-AES - Amazon.com, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1427,306.2,822.7,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:35:20+00:00,hotspot,pushy.io,52.2.146.208,14618,"AMAZON-AES - Amazon.com, Inc., US",classical,False,TLSv1.3,<NULL>,False,241,306.2,768.7,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:35:38+00:00,hotspot,tm-azurefd.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:35:40+00:00,hotspot,tm-azurefd.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:35:44+00:00,hotspot,apache.org,151.101.2.132,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,105.3,208.0,
+2026-12-21T06:35:46+00:00,hotspot,apache.org,151.101.2.132,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,243,105.3,308.0,
+2026-12-21T06:36:20+00:00,hotspot,manulife-sinochem.com,139.217.231.109,58593,"BLUECLOUD - Shanghai Blue Cloud Technology Co.,Ltd, CN",hybrid,False,,,False,,,,timeout
+2026-12-21T06:36:37+00:00,hotspot,manulife-sinochem.com,139.217.231.109,58593,"BLUECLOUD - Shanghai Blue Cloud Technology Co.,Ltd, CN",classical,False,,,False,,,,timeout
+2026-12-21T06:36:40+00:00,hotspot,shopify.com,23.227.38.33,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,214.1,545.2,
+2026-12-21T06:36:43+00:00,hotspot,shopify.com,23.227.38.33,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,214.1,438.7,
+2026-12-21T06:37:01+00:00,hotspot,ytimg.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:37:03+00:00,hotspot,ytimg.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:37:08+00:00,hotspot,registrar-servers.com,198.54.117.241,22612,"NAMECHEAP-NET - Namecheap, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1440,402.4,1441.4,
+2026-12-21T06:37:11+00:00,hotspot,registrar-servers.com,198.54.117.241,22612,"NAMECHEAP-NET - Namecheap, Inc., US",classical,True,TLSv1.3,X25519,False,254,402.4,973.3,
+2026-12-21T06:37:15+00:00,hotspot,outlook.com,52.96.214.50,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,False,TLSv1.3,<NULL>,False,1430,271.9,606.9,write:errno=104
+2026-12-21T06:37:17+00:00,hotspot,outlook.com,52.96.214.50,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,244,271.9,501.5,write:errno=104
+2026-12-21T06:37:35+00:00,hotspot,dns-parking.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:37:37+00:00,hotspot,dns-parking.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:37:41+00:00,hotspot,archive.org,207.241.224.2,7941,"INTERNET-ARCHIVE - Internet Archive, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,335.9,995.8,
+2026-12-21T06:37:44+00:00,hotspot,archive.org,207.241.224.2,7941,"INTERNET-ARCHIVE - Internet Archive, US",classical,True,TLSv1.3,X25519,False,244,335.9,988.0,
+2026-12-21T06:37:47+00:00,hotspot,cloudflare-dns.com,104.16.249.249,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1437,28.8,151.1,
+2026-12-21T06:37:50+00:00,hotspot,cloudflare-dns.com,104.16.249.249,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,251,28.8,287.4,
+2026-12-21T06:37:54+00:00,hotspot,office365.com,20.119.0.28,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1432,309.4,1129.6,
+2026-12-21T06:37:57+00:00,hotspot,office365.com,20.119.0.28,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,False,TLSv1.3,<NULL>,False,246,309.4,767.0,"<<< TLS 1.3, Alert [length 0002], fatal protocol_version"
+2026-12-21T06:38:15+00:00,hotspot,static.microsoft,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:38:17+00:00,hotspot,static.microsoft,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:38:37+00:00,hotspot,azurewebsites.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:38:39+00:00,hotspot,azurewebsites.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:38:58+00:00,hotspot,akamaized.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:39:00+00:00,hotspot,akamaized.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:39:04+00:00,hotspot,windows.com,20.231.239.246,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",hybrid,True,TLSv1.3,X25519,False,1430,291.1,1339.3,
+2026-12-21T06:39:07+00:00,hotspot,windows.com,20.231.239.246,8075,"MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation, US",classical,True,TLSv1.3,X25519,False,244,291.1,1279.5,
+2026-12-21T06:39:13+00:00,hotspot,nic.ru,31.177.80.4,48287,"RU-CENTER - JSC _RU-CENTER_, RU",hybrid,True,TLSv1.3,X25519,False,1425,511.8,2759.3,
+2026-12-21T06:39:17+00:00,hotspot,nic.ru,31.177.80.4,48287,"RU-CENTER - JSC _RU-CENTER_, RU",classical,True,TLSv1.3,X25519,False,239,511.8,1410.3,
+2026-12-21T06:39:20+00:00,hotspot,forms.gle,199.36.158.100,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,70.2,329.0,
+2026-12-21T06:39:22+00:00,hotspot,forms.gle,199.36.158.100,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,242,70.2,296.5,
+2026-12-21T06:39:27+00:00,hotspot,trbcdn.net,151.236.80.22,57363,"CDNvideo-AS - CDNvideo LLC, RU",hybrid,False,TLSv1.3,<NULL>,False,1429,307.8,826.0,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:39:29+00:00,hotspot,trbcdn.net,151.236.80.22,57363,"CDNvideo-AS - CDNvideo LLC, RU",classical,False,TLSv1.3,<NULL>,False,243,307.8,517.9,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:39:35+00:00,hotspot,netcraze.io,5.35.2.42,50340,"SELECTEL-MSK - JSC Selectel, RU",hybrid,False,TLSv1.3,<NULL>,False,1430,309.7,865.2,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:39:38+00:00,hotspot,netcraze.io,5.35.2.42,50340,"SELECTEL-MSK - JSC Selectel, RU",classical,False,TLSv1.3,<NULL>,False,244,309.7,631.6,"<<< TLS 1.3, Alert [length 0002], fatal handshake_failure"
+2026-12-21T06:39:41+00:00,hotspot,cnn.com,151.101.67.5,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1426,133.2,205.9,
+2026-12-21T06:39:43+00:00,hotspot,cnn.com,151.101.67.5,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,240,133.2,526.8,
+2026-12-21T06:39:47+00:00,hotspot,skyhigh.cloud,3.11.206.231,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519,False,1432,204.1,975.7,
+2026-12-21T06:39:50+00:00,hotspot,skyhigh.cloud,3.11.206.231,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,246,204.1,727.4,
+2026-12-21T06:40:09+00:00,hotspot,jomodns.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:40:11+00:00,hotspot,jomodns.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:40:35+00:00,hotspot,tumblr.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:40:37+00:00,hotspot,tumblr.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:40:43+00:00,hotspot,okcdn.ru,217.20.155.82,47764,"VK-AS - LLC VK, RU",hybrid,True,TLSv1.3,X25519,False,1427,236.6,1543.7,
+2026-12-21T06:40:46+00:00,hotspot,okcdn.ru,217.20.155.82,47764,"VK-AS - LLC VK, RU",classical,True,TLSv1.3,X25519,False,241,236.6,875.5,
+2026-12-21T06:40:49+00:00,hotspot,crashlytics.com,216.239.32.29,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1434,101.3,555.4,
+2026-12-21T06:40:51+00:00,hotspot,crashlytics.com,216.239.32.29,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,248,101.3,481.1,
+2026-12-21T06:41:16+00:00,hotspot,vk.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:41:18+00:00,hotspot,vk.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:41:21+00:00,hotspot,nytimes.com,151.101.65.164,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,73.7,225.6,
+2026-12-21T06:41:23+00:00,hotspot,nytimes.com,151.101.65.164,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,244,73.7,309.2,
+2026-12-21T06:41:28+00:00,hotspot,telekom.net,80.158.66.24,34086,"SCZN-AS - T-Systems International GmbH, DE",hybrid,True,TLSv1.3,X25519,False,1430,205.9,1338.7,
+2026-12-21T06:41:32+00:00,hotspot,telekom.net,80.158.66.24,34086,"SCZN-AS - T-Systems International GmbH, DE",classical,True,TLSv1.3,X25519,False,244,205.9,1969.0,
+2026-12-21T06:42:04+00:00,hotspot,telegram.org,149.154.167.99,62041,"Telegram - Telegram Messenger Inc, VG",hybrid,False,,,False,,,,timeout
+2026-12-21T06:42:21+00:00,hotspot,telegram.org,149.154.167.99,62041,"Telegram - Telegram Messenger Inc, VG",classical,False,,,False,,,,timeout
+2026-12-21T06:42:24+00:00,hotspot,forter.com,141.193.213.21,209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,29.9,217.4,
+2026-12-21T06:42:26+00:00,hotspot,forter.com,141.193.213.21,209242,"CLOUDFLARESPECTRUM - Cloudflare London, LLC, US",classical,True,TLSv1.3,X25519,False,243,29.9,310.8,
+2026-12-21T06:42:31+00:00,hotspot,ubuntu.com,185.125.190.20,41231,"CANONICAL-AS - Canonical Group Limited, GB",hybrid,True,TLSv1.3,X25519,False,1429,202.7,1034.7,
+2026-12-21T06:42:33+00:00,hotspot,ubuntu.com,185.125.190.20,41231,"CANONICAL-AS - Canonical Group Limited, GB",classical,True,TLSv1.3,X25519,False,243,202.7,664.1,
+2026-12-21T06:42:37+00:00,hotspot,creativecommons.org,104.20.6.134,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1438,143.9,499.9,
+2026-12-21T06:42:40+00:00,hotspot,creativecommons.org,104.20.6.134,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,252,143.9,600.2,
+2026-12-21T06:42:42+00:00,hotspot,discord.gg,162.159.135.234,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,31.5,148.1,
+2026-12-21T06:42:45+00:00,hotspot,discord.gg,162.159.135.234,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,243,31.5,145.6,
+2026-12-21T06:42:48+00:00,hotspot,meraki.com,13.224.236.81,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,85.7,226.0,
+2026-12-21T06:42:50+00:00,hotspot,meraki.com,13.224.236.81,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,243,85.7,211.5,
+2026-12-21T06:42:53+00:00,hotspot,hcaptcha.com,104.19.230.21,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,34.2,128.0,
+2026-12-21T06:42:55+00:00,hotspot,hcaptcha.com,104.19.230.21,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,245,34.2,449.2,
+2026-12-21T06:42:58+00:00,hotspot,w3.org,104.18.23.19,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1425,29.3,156.6,
+2026-12-21T06:43:00+00:00,hotspot,w3.org,104.18.23.19,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,239,29.3,148.0,
+2026-12-21T06:43:03+00:00,hotspot,ipify.org,104.26.12.205,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,183.0,483.9,
+2026-12-21T06:43:06+00:00,hotspot,ipify.org,104.26.12.205,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,242,183.0,357.8,
+2026-12-21T06:43:09+00:00,hotspot,snapchat.com,34.149.46.130,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,133.6,459.3,
+2026-12-21T06:43:11+00:00,hotspot,snapchat.com,34.149.46.130,396982,"GOOGLE-CLOUD-PLATFORM - Google LLC, US",classical,True,TLSv1.3,X25519,False,245,133.6,459.9,
+2026-12-21T06:43:15+00:00,hotspot,gravatar.com,192.0.80.239,2635,"AUTOMATTIC - Automattic, Inc, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1431,376.1,918.3,
+2026-12-21T06:43:18+00:00,hotspot,gravatar.com,192.0.80.239,2635,"AUTOMATTIC - Automattic, Inc, US",classical,True,TLSv1.3,X25519,False,245,376.1,878.9,
+2026-12-21T06:43:21+00:00,hotspot,paypal.com,162.159.141.96,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,40.6,308.3,
+2026-12-21T06:43:23+00:00,hotspot,paypal.com,162.159.141.96,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,243,40.6,139.6,
+2026-12-21T06:43:56+00:00,hotspot,amazon-adsystem.com,54.145.59.57,14618,"AMAZON-AES - Amazon.com, Inc., US",hybrid,False,,,False,,,,timeout
+2026-12-21T06:44:13+00:00,hotspot,amazon-adsystem.com,54.145.59.57,14618,"AMAZON-AES - Amazon.com, Inc., US",classical,False,,,False,,,,timeout
+2026-12-21T06:44:17+00:00,hotspot,samsungcloud.com,13.227.15.59,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1435,51.1,365.4,
+2026-12-21T06:44:19+00:00,hotspot,samsungcloud.com,13.227.15.59,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,249,51.1,246.4,
+2026-12-21T06:44:22+00:00,hotspot,discord.com,162.159.135.232,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,27.8,157.2,
+2026-12-21T06:44:24+00:00,hotspot,discord.com,162.159.135.232,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,27.8,147.3,
+2026-12-21T06:44:28+00:00,hotspot,doi.org,104.26.5.132,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1426,128.8,620.2,
+2026-12-21T06:44:30+00:00,hotspot,doi.org,104.26.5.132,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,240,128.8,463.3,
+2026-12-21T06:44:35+00:00,hotspot,reg.ru,194.67.72.31,197695,"AS-REGRU - _Domain names registrar REG.RU_, Ltd, RU",hybrid,True,TLSv1.3,X25519,False,1425,276.4,1516.7,
+2026-12-21T06:44:38+00:00,hotspot,reg.ru,194.67.72.31,197695,"AS-REGRU - _Domain names registrar REG.RU_, Ltd, RU",classical,True,TLSv1.3,X25519,False,239,276.4,1112.7,
+2026-12-21T06:44:41+00:00,hotspot,pages.dev,104.18.20.135,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1428,202.9,542.4,
+2026-12-21T06:44:43+00:00,hotspot,pages.dev,104.18.20.135,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,242,202.9,153.0,
+2026-12-21T06:44:47+00:00,hotspot,firefox-portal-detection.com,151.101.129.91,54113,"FASTLY - Fastly, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1447,202.6,821.8,
+2026-12-21T06:44:50+00:00,hotspot,firefox-portal-detection.com,151.101.129.91,54113,"FASTLY - Fastly, Inc., US",classical,True,TLSv1.3,X25519,False,261,202.6,847.1,
+2026-12-21T06:44:53+00:00,hotspot,flickr.com,13.227.15.20,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1429,137.8,206.2,
+2026-12-21T06:44:55+00:00,hotspot,flickr.com,13.227.15.20,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,True,TLSv1.3,X25519,False,243,137.8,207.1,
+2026-12-21T06:44:58+00:00,hotspot,pki.goog,216.239.32.29,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1427,71.5,345.6,
+2026-12-21T06:45:00+00:00,hotspot,pki.goog,216.239.32.29,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,241,71.5,388.3,
+2026-12-21T06:45:04+00:00,hotspot,mts.ru,178.248.238.27,51115,"HLL-AS - HLL LLC, RU",hybrid,True,TLSv1.3,X25519,False,1425,202.4,1131.6,
+2026-12-21T06:45:07+00:00,hotspot,mts.ru,178.248.238.27,51115,"HLL-AS - HLL LLC, RU",classical,True,TLSv1.3,X25519,False,239,202.4,478.4,
+2026-12-21T06:45:10+00:00,hotspot,example.com,172.66.147.243,13335,"CLOUDFLARENET - Cloudflare, Inc., US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1430,124.9,517.7,
+2026-12-21T06:45:13+00:00,hotspot,example.com,172.66.147.243,13335,"CLOUDFLARENET - Cloudflare, Inc., US",classical,True,TLSv1.3,X25519,False,244,124.9,406.6,
+2026-12-21T06:45:45+00:00,hotspot,macromedia.com,192.150.16.118,NA,NA,hybrid,False,,,False,,,,timeout
+2026-12-21T06:46:02+00:00,hotspot,macromedia.com,192.150.16.118,NA,NA,classical,False,,,False,,,,timeout
+2026-12-21T06:46:21+00:00,hotspot,spov-msedge.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:46:23+00:00,hotspot,spov-msedge.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:46:27+00:00,hotspot,youtube-nocookie.com,142.251.37.142,15169,"GOOGLE - Google LLC, US",hybrid,True,TLSv1.3,X25519MLKEM768,True,1439,175.1,604.6,
+2026-12-21T06:46:29+00:00,hotspot,youtube-nocookie.com,142.251.37.142,15169,"GOOGLE - Google LLC, US",classical,True,TLSv1.3,X25519,False,253,175.1,422.7,
+2026-12-21T06:46:33+00:00,hotspot,quickconnect.to,44.237.220.130,16509,"AMAZON-02 - Amazon.com, Inc., US",hybrid,False,TLSv1.3,<NULL>,False,1434,306.5,766.1,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-21T06:46:36+00:00,hotspot,quickconnect.to,44.237.220.130,16509,"AMAZON-02 - Amazon.com, Inc., US",classical,False,TLSv1.3,<NULL>,False,248,306.5,768.1,"<<< TLS 1.3, Alert [length 0002], warning close_notify"
+2026-12-21T06:46:54+00:00,hotspot,playstation.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:46:56+00:00,hotspot,playstation.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:47:15+00:00,hotspot,dnsowl.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:47:17+00:00,hotspot,dnsowl.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:47:35+00:00,hotspot,ax-msedge.net,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:47:37+00:00,hotspot,ax-msedge.net,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:47:56+00:00,hotspot,ksyuncdn.com,,,,hybrid,False,,,False,,,,dns_failure
+2026-12-21T06:47:58+00:00,hotspot,ksyuncdn.com,,,,classical,False,,,False,,,,dns_failure
+2026-12-21T06:48:31+00:00,hotspot,nflximg.com,207.45.72.215,40027,"NETFLIX-ASN - Netflix Streaming Services Inc., US",hybrid,False,,,False,,,,timeout
+2026-12-21T06:48:48+00:00,hotspot,nflximg.com,207.45.72.215,40027,"NETFLIX-ASN - Netflix Streaming Services Inc., US",classical,False,,,False,,,,timeout
